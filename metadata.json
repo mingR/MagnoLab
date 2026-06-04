@@ -1,0 +1,6 @@
+{
+  "name": "电磁铁趣学实验室",
+  "description": "专为8-12岁小学生设计的电磁铁互动科学实验App，包含虚拟实验室、磁力吊车小游戏、实验记录本配及趣味科普关卡。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
